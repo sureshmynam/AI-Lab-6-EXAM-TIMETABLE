@@ -1,0 +1,100 @@
+{
+  "generatedAt": "2026-11-26T17:21:58.343283+00:00",
+  "solved": true,
+  "schedule": [
+    {
+      "subjectId": "sub-1",
+      "subject": "Artificial Intelligence (AI)",
+      "code": "AI-501",
+      "group": "BCA Sem 5",
+      "students": 55,
+      "duration": "3 Hours",
+      "day": "Monday",
+      "slotId": "morning",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "roomId": "room-a",
+      "room": "Room A",
+      "roomCapacity": 60
+    },
+    {
+      "subjectId": "sub-5",
+      "subject": "Python Programming",
+      "code": "PY-505",
+      "group": "MCA Sem 5",
+      "students": 35,
+      "duration": "3 Hours",
+      "day": "Monday",
+      "slotId": "morning",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "roomId": "room-b",
+      "room": "Room B",
+      "roomCapacity": 40
+    },
+    {
+      "subjectId": "sub-6",
+      "subject": "Data Science",
+      "code": "DS-506",
+      "group": "B.Tech Sem 5",
+      "students": 30,
+      "duration": "3 Hours",
+      "day": "Monday",
+      "slotId": "morning",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "roomId": "room-c",
+      "room": "Room C",
+      "roomCapacity": 30
+    },
+    {
+      "subjectId": "sub-2",
+      "subject": "Machine Learning (ML)",
+      "code": "ML-502",
+      "group": "BCA Sem 5",
+      "students": 50,
+      "duration": "3 Hours",
+      "day": "Monday",
+      "slotId": "afternoon",
+      "slot": "Afternoon",
+      "time": "02:00 PM \u2013 05:00 PM",
+      "roomId": "room-a",
+      "room": "Room A",
+      "roomCapacity": 60
+    },
+    {
+      "subjectId": "sub-4",
+      "subject": "Computer Networks (CN)",
+      "code": "CN-504",
+      "group": "B.Tech Sem 5",
+      "students": 40,
+      "duration": "3 Hours",
+      "day": "Monday",
+      "slotId": "afternoon",
+      "slot": "Afternoon",
+      "time": "02:00 PM \u2013 05:00 PM",
+      "roomId": "room-b",
+      "room": "Room B",
+      "roomCapacity": 40
+    },
+    {
+      "subjectId": "sub-3",
+      "subject": "Database Management (DBMS)",
+      "code": "DB-503",
+      "group": "MCA Sem 5",
+      "students": 45,
+      "duration": "3 Hours",
+      "day": "Tuesday",
+      "slotId": "morning",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "roomId": "room-a",
+      "room": "Room A",
+      "roomCapacity": 60
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "violations": []
+  }
+}

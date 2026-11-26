@@ -1,0 +1,23 @@
+[
+  {
+    "id": "room-a",
+    "name": "Room A",
+    "capacity": 60,
+    "building": "Academic Block I",
+    "enabled": true
+  },
+  {
+    "id": "room-b",
+    "name": "Room B",
+    "capacity": 40,
+    "building": "Academic Block I",
+    "enabled": true
+  },
+  {
+    "id": "room-c",
+    "name": "Room C",
+    "capacity": 30,
+    "building": "Academic Block II",
+    "enabled": true
+  }
+]

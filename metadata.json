@@ -1,0 +1,6 @@
+{
+  "name": "ExamCSP Studio — AI Exam Timetable Generator",
+  "description": "Constraint Satisfaction Problem examination scheduler powered by Backtracking Search, MRV heuristics, Forward Checking, and live search tree visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

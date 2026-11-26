@@ -1,0 +1,33 @@
+{
+  "selectedDays": ["Monday", "Tuesday", "Wednesday"],
+  "allDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  "timeSlots": [
+    {
+      "id": "morning",
+      "label": "Morning",
+      "time": "09:00 AM – 12:00 PM",
+      "enabled": true
+    },
+    {
+      "id": "afternoon",
+      "label": "Afternoon",
+      "time": "02:00 PM – 05:00 PM",
+      "enabled": true
+    }
+  ],
+  "maxExamsPerGroupPerDay": 2,
+  "studentGroups": ["BCA Sem 5", "MCA Sem 5", "B.Tech Sem 5"],
+  "constraints": {
+    "noRoomConflict": true,
+    "noGroupClash": true,
+    "roomCapacity": true,
+    "assignOnce": true,
+    "maxExamsPerDay": true,
+    "validTimeSlots": true
+  },
+  "heuristics": {
+    "useMRV": true,
+    "useForwardChecking": true,
+    "executionSpeedMs": 450
+  }
+}

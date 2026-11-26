@@ -1,0 +1,56 @@
+[
+  {
+    "id": "sub-1",
+    "name": "Artificial Intelligence (AI)",
+    "code": "AI-501",
+    "students": 55,
+    "duration": "3 Hours",
+    "group": "BCA Sem 5",
+    "enabled": true
+  },
+  {
+    "id": "sub-2",
+    "name": "Machine Learning (ML)",
+    "code": "ML-502",
+    "students": 50,
+    "duration": "3 Hours",
+    "group": "BCA Sem 5",
+    "enabled": true
+  },
+  {
+    "id": "sub-3",
+    "name": "Database Management (DBMS)",
+    "code": "DB-503",
+    "students": 45,
+    "duration": "3 Hours",
+    "group": "MCA Sem 5",
+    "enabled": true
+  },
+  {
+    "id": "sub-4",
+    "name": "Computer Networks (CN)",
+    "code": "CN-504",
+    "students": 40,
+    "duration": "3 Hours",
+    "group": "B.Tech Sem 5",
+    "enabled": true
+  },
+  {
+    "id": "sub-5",
+    "name": "Python Programming",
+    "code": "PY-505",
+    "students": 35,
+    "duration": "3 Hours",
+    "group": "MCA Sem 5",
+    "enabled": true
+  },
+  {
+    "id": "sub-6",
+    "name": "Data Science",
+    "code": "DS-506",
+    "students": 30,
+    "duration": "3 Hours",
+    "group": "B.Tech Sem 5",
+    "enabled": true
+  }
+]

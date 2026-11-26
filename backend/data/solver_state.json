@@ -1,0 +1,716 @@
+{
+  "initialized": true,
+  "solved": true,
+  "failureReason": null,
+  "currentStep": 23,
+  "totalSteps": 23,
+  "events": [
+    {
+      "step": 1,
+      "type": "MRV_SELECT",
+      "subjectId": "sub-1",
+      "subject": "Artificial Intelligence (AI)",
+      "day": "-",
+      "slot": "-",
+      "time": "-",
+      "room": "-",
+      "explanation": "MRV selected Artificial Intelligence (AI) with fewest remaining legal values (6). Legal domain sizes -> [Artificial Intelligence: 6, Machine Learning: 6, Database Management: 6, Computer Networks: 12, Python Programming: 12, Data Science: 18].",
+      "depth": 1,
+      "nodeId": "node-0",
+      "parentNodeId": "node-0",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 6,
+        "Machine Learning (ML)": 6,
+        "Database Management (DBMS)": 6,
+        "Computer Networks (CN)": 12,
+        "Python Programming": 12,
+        "Data Science": 18
+      }
+    },
+    {
+      "step": 2,
+      "type": "ASSIGN",
+      "subjectId": "sub-1",
+      "subject": "Artificial Intelligence (AI)",
+      "day": "Monday",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "room": "Room A",
+      "explanation": "Assigned Artificial Intelligence (AI) (BCA Sem 5, 55 students) -> Monday, Morning, Room A.",
+      "depth": 1,
+      "nodeId": "node-1",
+      "parentNodeId": "node-0",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 6,
+        "Machine Learning (ML)": 6,
+        "Database Management (DBMS)": 6,
+        "Computer Networks (CN)": 12,
+        "Python Programming": 12,
+        "Data Science": 18
+      }
+    },
+    {
+      "step": 3,
+      "type": "FORWARD_CHECK",
+      "subjectId": "sub-1",
+      "subject": "Artificial Intelligence (AI)",
+      "day": "Monday",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "room": "Room A",
+      "explanation": "Pruned 7 conflicting value(s): Machine Learning (ML) (-3), Database Management (DBMS) (-1), Computer Networks (CN) (-1), Python Programming (-1), Data Science (-1).",
+      "depth": 1,
+      "nodeId": "node-1",
+      "parentNodeId": "node-0",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 5,
+        "Database Management (DBMS)": 5,
+        "Computer Networks (CN)": 11,
+        "Python Programming": 11,
+        "Data Science": 17
+      }
+    },
+    {
+      "step": 4,
+      "type": "MRV_SELECT",
+      "subjectId": "sub-2",
+      "subject": "Machine Learning (ML)",
+      "day": "-",
+      "slot": "-",
+      "time": "-",
+      "room": "-",
+      "explanation": "MRV selected Machine Learning (ML) with fewest remaining legal values (5). Legal domain sizes -> [Machine Learning: 5, Database Management: 5, Computer Networks: 11, Python Programming: 11, Data Science: 17].",
+      "depth": 2,
+      "nodeId": "node-1",
+      "parentNodeId": "node-1",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 5,
+        "Database Management (DBMS)": 5,
+        "Computer Networks (CN)": 11,
+        "Python Programming": 11,
+        "Data Science": 17
+      }
+    },
+    {
+      "step": 5,
+      "type": "ASSIGN",
+      "subjectId": "sub-2",
+      "subject": "Machine Learning (ML)",
+      "day": "Monday",
+      "slot": "Afternoon",
+      "time": "02:00 PM \u2013 05:00 PM",
+      "room": "Room A",
+      "explanation": "Assigned Machine Learning (ML) (BCA Sem 5, 50 students) -> Monday, Afternoon, Room A.",
+      "depth": 2,
+      "nodeId": "node-2",
+      "parentNodeId": "node-1",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 5,
+        "Database Management (DBMS)": 5,
+        "Computer Networks (CN)": 11,
+        "Python Programming": 11,
+        "Data Science": 17
+      }
+    },
+    {
+      "step": 6,
+      "type": "FORWARD_CHECK",
+      "subjectId": "sub-2",
+      "subject": "Machine Learning (ML)",
+      "day": "Monday",
+      "slot": "Afternoon",
+      "time": "02:00 PM \u2013 05:00 PM",
+      "room": "Room A",
+      "explanation": "Pruned 4 conflicting value(s): Database Management (DBMS) (-1), Computer Networks (CN) (-1), Python Programming (-1), Data Science (-1).",
+      "depth": 2,
+      "nodeId": "node-2",
+      "parentNodeId": "node-1",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 4,
+        "Computer Networks (CN)": 10,
+        "Python Programming": 10,
+        "Data Science": 16
+      }
+    },
+    {
+      "step": 7,
+      "type": "MRV_SELECT",
+      "subjectId": "sub-3",
+      "subject": "Database Management (DBMS)",
+      "day": "-",
+      "slot": "-",
+      "time": "-",
+      "room": "-",
+      "explanation": "MRV selected Database Management (DBMS) with fewest remaining legal values (4). Legal domain sizes -> [Database Management: 4, Computer Networks: 10, Python Programming: 10, Data Science: 16].",
+      "depth": 3,
+      "nodeId": "node-2",
+      "parentNodeId": "node-2",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 4,
+        "Computer Networks (CN)": 10,
+        "Python Programming": 10,
+        "Data Science": 16
+      }
+    },
+    {
+      "step": 8,
+      "type": "REJECT",
+      "subjectId": "sub-3",
+      "subject": "Database Management (DBMS)",
+      "day": "Monday",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "room": "Room B",
+      "explanation": "Rejected (Room Capacity): Room B capacity (40) < Database Management (DBMS) students (45).",
+      "depth": 3,
+      "nodeId": "node-3",
+      "parentNodeId": "node-2",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 4,
+        "Computer Networks (CN)": 10,
+        "Python Programming": 10,
+        "Data Science": 16
+      }
+    },
+    {
+      "step": 9,
+      "type": "REJECT",
+      "subjectId": "sub-3",
+      "subject": "Database Management (DBMS)",
+      "day": "Monday",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "room": "Room C",
+      "explanation": "Rejected (Room Capacity): Room C capacity (30) < Database Management (DBMS) students (45).",
+      "depth": 3,
+      "nodeId": "node-4",
+      "parentNodeId": "node-2",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 4,
+        "Computer Networks (CN)": 10,
+        "Python Programming": 10,
+        "Data Science": 16
+      }
+    },
+    {
+      "step": 10,
+      "type": "REJECT",
+      "subjectId": "sub-3",
+      "subject": "Database Management (DBMS)",
+      "day": "Monday",
+      "slot": "Afternoon",
+      "time": "02:00 PM \u2013 05:00 PM",
+      "room": "Room B",
+      "explanation": "Rejected (Room Capacity): Room B capacity (40) < Database Management (DBMS) students (45).",
+      "depth": 3,
+      "nodeId": "node-5",
+      "parentNodeId": "node-2",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 4,
+        "Computer Networks (CN)": 10,
+        "Python Programming": 10,
+        "Data Science": 16
+      }
+    },
+    {
+      "step": 11,
+      "type": "REJECT",
+      "subjectId": "sub-3",
+      "subject": "Database Management (DBMS)",
+      "day": "Monday",
+      "slot": "Afternoon",
+      "time": "02:00 PM \u2013 05:00 PM",
+      "room": "Room C",
+      "explanation": "Rejected (Room Capacity): Room C capacity (30) < Database Management (DBMS) students (45).",
+      "depth": 3,
+      "nodeId": "node-6",
+      "parentNodeId": "node-2",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 4,
+        "Computer Networks (CN)": 10,
+        "Python Programming": 10,
+        "Data Science": 16
+      }
+    },
+    {
+      "step": 12,
+      "type": "ASSIGN",
+      "subjectId": "sub-3",
+      "subject": "Database Management (DBMS)",
+      "day": "Tuesday",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "room": "Room A",
+      "explanation": "Assigned Database Management (DBMS) (MCA Sem 5, 45 students) -> Tuesday, Morning, Room A.",
+      "depth": 3,
+      "nodeId": "node-7",
+      "parentNodeId": "node-2",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 4,
+        "Computer Networks (CN)": 10,
+        "Python Programming": 10,
+        "Data Science": 16
+      }
+    },
+    {
+      "step": 13,
+      "type": "FORWARD_CHECK",
+      "subjectId": "sub-3",
+      "subject": "Database Management (DBMS)",
+      "day": "Tuesday",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "room": "Room A",
+      "explanation": "Pruned 5 conflicting value(s): Computer Networks (CN) (-1), Python Programming (-3), Data Science (-1).",
+      "depth": 3,
+      "nodeId": "node-7",
+      "parentNodeId": "node-2",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 9,
+        "Python Programming": 8,
+        "Data Science": 15
+      }
+    },
+    {
+      "step": 14,
+      "type": "MRV_SELECT",
+      "subjectId": "sub-5",
+      "subject": "Python Programming",
+      "day": "-",
+      "slot": "-",
+      "time": "-",
+      "room": "-",
+      "explanation": "MRV selected Python Programming with fewest remaining legal values (8). Legal domain sizes -> [Computer Networks: 9, Python Programming: 8, Data Science: 15].",
+      "depth": 4,
+      "nodeId": "node-7",
+      "parentNodeId": "node-7",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 9,
+        "Python Programming": 8,
+        "Data Science": 15
+      }
+    },
+    {
+      "step": 15,
+      "type": "ASSIGN",
+      "subjectId": "sub-5",
+      "subject": "Python Programming",
+      "day": "Monday",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "room": "Room B",
+      "explanation": "Assigned Python Programming (MCA Sem 5, 35 students) -> Monday, Morning, Room B.",
+      "depth": 4,
+      "nodeId": "node-8",
+      "parentNodeId": "node-7",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 9,
+        "Python Programming": 8,
+        "Data Science": 15
+      }
+    },
+    {
+      "step": 16,
+      "type": "FORWARD_CHECK",
+      "subjectId": "sub-5",
+      "subject": "Python Programming",
+      "day": "Monday",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "room": "Room B",
+      "explanation": "Pruned 2 conflicting value(s): Computer Networks (CN) (-1), Data Science (-1).",
+      "depth": 4,
+      "nodeId": "node-8",
+      "parentNodeId": "node-7",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 8,
+        "Python Programming": 1,
+        "Data Science": 14
+      }
+    },
+    {
+      "step": 17,
+      "type": "MRV_SELECT",
+      "subjectId": "sub-4",
+      "subject": "Computer Networks (CN)",
+      "day": "-",
+      "slot": "-",
+      "time": "-",
+      "room": "-",
+      "explanation": "MRV selected Computer Networks (CN) with fewest remaining legal values (8). Legal domain sizes -> [Computer Networks: 8, Data Science: 14].",
+      "depth": 5,
+      "nodeId": "node-8",
+      "parentNodeId": "node-8",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 8,
+        "Python Programming": 1,
+        "Data Science": 14
+      }
+    },
+    {
+      "step": 18,
+      "type": "REJECT",
+      "subjectId": "sub-4",
+      "subject": "Computer Networks (CN)",
+      "day": "Monday",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "room": "Room C",
+      "explanation": "Rejected (Room Capacity): Room C capacity (30) < Computer Networks (CN) students (40).",
+      "depth": 5,
+      "nodeId": "node-9",
+      "parentNodeId": "node-8",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 8,
+        "Python Programming": 1,
+        "Data Science": 14
+      }
+    },
+    {
+      "step": 19,
+      "type": "ASSIGN",
+      "subjectId": "sub-4",
+      "subject": "Computer Networks (CN)",
+      "day": "Monday",
+      "slot": "Afternoon",
+      "time": "02:00 PM \u2013 05:00 PM",
+      "room": "Room B",
+      "explanation": "Assigned Computer Networks (CN) (B.Tech Sem 5, 40 students) -> Monday, Afternoon, Room B.",
+      "depth": 5,
+      "nodeId": "node-10",
+      "parentNodeId": "node-8",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 8,
+        "Python Programming": 1,
+        "Data Science": 14
+      }
+    },
+    {
+      "step": 20,
+      "type": "FORWARD_CHECK",
+      "subjectId": "sub-4",
+      "subject": "Computer Networks (CN)",
+      "day": "Monday",
+      "slot": "Afternoon",
+      "time": "02:00 PM \u2013 05:00 PM",
+      "room": "Room B",
+      "explanation": "Pruned 2 conflicting value(s): Data Science (-2).",
+      "depth": 5,
+      "nodeId": "node-10",
+      "parentNodeId": "node-8",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 1,
+        "Python Programming": 1,
+        "Data Science": 12
+      }
+    },
+    {
+      "step": 21,
+      "type": "MRV_SELECT",
+      "subjectId": "sub-6",
+      "subject": "Data Science",
+      "day": "-",
+      "slot": "-",
+      "time": "-",
+      "room": "-",
+      "explanation": "MRV selected Data Science with fewest remaining legal values (12). Legal domain sizes -> [Data Science: 12].",
+      "depth": 6,
+      "nodeId": "node-10",
+      "parentNodeId": "node-10",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 1,
+        "Python Programming": 1,
+        "Data Science": 12
+      }
+    },
+    {
+      "step": 22,
+      "type": "ASSIGN",
+      "subjectId": "sub-6",
+      "subject": "Data Science",
+      "day": "Monday",
+      "slot": "Morning",
+      "time": "09:00 AM \u2013 12:00 PM",
+      "room": "Room C",
+      "explanation": "Assigned Data Science (B.Tech Sem 5, 30 students) -> Monday, Morning, Room C.",
+      "depth": 6,
+      "nodeId": "node-11",
+      "parentNodeId": "node-10",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 1,
+        "Python Programming": 1,
+        "Data Science": 12
+      }
+    },
+    {
+      "step": 23,
+      "type": "SOLUTION_FOUND",
+      "subjectId": "",
+      "subject": "All Subjects",
+      "day": "-",
+      "slot": "-",
+      "time": "-",
+      "room": "-",
+      "explanation": "Valid schedule verified for all 6 examination(s).",
+      "depth": 6,
+      "nodeId": "node-12",
+      "parentNodeId": "node-11",
+      "domainSizes": {
+        "Artificial Intelligence (AI)": 1,
+        "Machine Learning (ML)": 1,
+        "Database Management (DBMS)": 1,
+        "Computer Networks (CN)": 1,
+        "Python Programming": 1,
+        "Data Science": 1
+      }
+    }
+  ],
+  "treeNodes": [
+    {
+      "id": "node-0",
+      "parentId": null,
+      "label": "Initial CSP",
+      "subject": "Root",
+      "assignment": null,
+      "status": "root",
+      "depth": 0,
+      "step": 0,
+      "reason": "6 subject variable(s), 3 room(s)."
+    },
+    {
+      "id": "node-1",
+      "parentId": "node-0",
+      "label": "AI-501 -> Mon \u00b7 Morning \u00b7 Room A",
+      "subject": "Artificial Intelligence (AI)",
+      "assignment": {
+        "day": "Monday",
+        "slot": "Morning",
+        "room": "Room A"
+      },
+      "status": "assigned",
+      "depth": 1,
+      "step": 2,
+      "reason": "Assigned Artificial Intelligence (AI) (55 students, BCA Sem 5) to Room A."
+    },
+    {
+      "id": "node-2",
+      "parentId": "node-1",
+      "label": "ML-502 -> Mon \u00b7 Afternoon \u00b7 Room A",
+      "subject": "Machine Learning (ML)",
+      "assignment": {
+        "day": "Monday",
+        "slot": "Afternoon",
+        "room": "Room A"
+      },
+      "status": "assigned",
+      "depth": 2,
+      "step": 5,
+      "reason": "Assigned Machine Learning (ML) (50 students, BCA Sem 5) to Room A."
+    },
+    {
+      "id": "node-3",
+      "parentId": "node-2",
+      "label": "DB-503 -> Mon \u00b7 Morning \u00b7 Room B",
+      "subject": "Database Management (DBMS)",
+      "assignment": {
+        "day": "Monday",
+        "slot": "Morning",
+        "room": "Room B"
+      },
+      "status": "rejected",
+      "depth": 3,
+      "step": 8,
+      "reason": "[Room Capacity] Room B capacity (40) < Database Management (DBMS) students (45)."
+    },
+    {
+      "id": "node-4",
+      "parentId": "node-2",
+      "label": "DB-503 -> Mon \u00b7 Morning \u00b7 Room C",
+      "subject": "Database Management (DBMS)",
+      "assignment": {
+        "day": "Monday",
+        "slot": "Morning",
+        "room": "Room C"
+      },
+      "status": "rejected",
+      "depth": 3,
+      "step": 9,
+      "reason": "[Room Capacity] Room C capacity (30) < Database Management (DBMS) students (45)."
+    },
+    {
+      "id": "node-5",
+      "parentId": "node-2",
+      "label": "DB-503 -> Mon \u00b7 Afternoon \u00b7 Room B",
+      "subject": "Database Management (DBMS)",
+      "assignment": {
+        "day": "Monday",
+        "slot": "Afternoon",
+        "room": "Room B"
+      },
+      "status": "rejected",
+      "depth": 3,
+      "step": 10,
+      "reason": "[Room Capacity] Room B capacity (40) < Database Management (DBMS) students (45)."
+    },
+    {
+      "id": "node-6",
+      "parentId": "node-2",
+      "label": "DB-503 -> Mon \u00b7 Afternoon \u00b7 Room C",
+      "subject": "Database Management (DBMS)",
+      "assignment": {
+        "day": "Monday",
+        "slot": "Afternoon",
+        "room": "Room C"
+      },
+      "status": "rejected",
+      "depth": 3,
+      "step": 11,
+      "reason": "[Room Capacity] Room C capacity (30) < Database Management (DBMS) students (45)."
+    },
+    {
+      "id": "node-7",
+      "parentId": "node-2",
+      "label": "DB-503 -> Tue \u00b7 Morning \u00b7 Room A",
+      "subject": "Database Management (DBMS)",
+      "assignment": {
+        "day": "Tuesday",
+        "slot": "Morning",
+        "room": "Room A"
+      },
+      "status": "assigned",
+      "depth": 3,
+      "step": 12,
+      "reason": "Assigned Database Management (DBMS) (45 students, MCA Sem 5) to Room A."
+    },
+    {
+      "id": "node-8",
+      "parentId": "node-7",
+      "label": "PY-505 -> Mon \u00b7 Morning \u00b7 Room B",
+      "subject": "Python Programming",
+      "assignment": {
+        "day": "Monday",
+        "slot": "Morning",
+        "room": "Room B"
+      },
+      "status": "assigned",
+      "depth": 4,
+      "step": 15,
+      "reason": "Assigned Python Programming (35 students, MCA Sem 5) to Room B."
+    },
+    {
+      "id": "node-9",
+      "parentId": "node-8",
+      "label": "CN-504 -> Mon \u00b7 Morning \u00b7 Room C",
+      "subject": "Computer Networks (CN)",
+      "assignment": {
+        "day": "Monday",
+        "slot": "Morning",
+        "room": "Room C"
+      },
+      "status": "rejected",
+      "depth": 5,
+      "step": 18,
+      "reason": "[Room Capacity] Room C capacity (30) < Computer Networks (CN) students (40)."
+    },
+    {
+      "id": "node-10",
+      "parentId": "node-8",
+      "label": "CN-504 -> Mon \u00b7 Afternoon \u00b7 Room B",
+      "subject": "Computer Networks (CN)",
+      "assignment": {
+        "day": "Monday",
+        "slot": "Afternoon",
+        "room": "Room B"
+      },
+      "status": "assigned",
+      "depth": 5,
+      "step": 19,
+      "reason": "Assigned Computer Networks (CN) (40 students, B.Tech Sem 5) to Room B."
+    },
+    {
+      "id": "node-11",
+      "parentId": "node-10",
+      "label": "DS-506 -> Mon \u00b7 Morning \u00b7 Room C",
+      "subject": "Data Science",
+      "assignment": {
+        "day": "Monday",
+        "slot": "Morning",
+        "room": "Room C"
+      },
+      "status": "assigned",
+      "depth": 6,
+      "step": 22,
+      "reason": "Assigned Data Science (30 students, B.Tech Sem 5) to Room C."
+    },
+    {
+      "id": "node-12",
+      "parentId": "node-11",
+      "label": "Solution Found",
+      "subject": "All Subjects",
+      "assignment": null,
+      "status": "solution",
+      "depth": 6,
+      "step": 23,
+      "reason": "Complete valid timetable found for all 6 subjects."
+    }
+  ],
+  "stats": {
+    "totalSearchNodes": 13,
+    "successfulAssignments": 6,
+    "rejectedCandidates": 5,
+    "backtrackingCount": 0,
+    "constraintChecks": 3635,
+    "forwardCheckingOps": 250,
+    "variablesAssigned": 6,
+    "remainingVariables": 0,
+    "maxRecursionDepth": 6,
+    "executionTimeMs": 2.372
+  }
+}
